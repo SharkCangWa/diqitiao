@@ -1,0 +1,26 @@
+{
+  "name": "第七条",
+  "short_name": "第七条",
+  "description": "市立档案楼的周五夜班：四档恐怖、9 个解谜、12 个结局。",
+  "lang": "zh-Hans",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#070605",
+  "theme_color": "#100e0c",
+  "icons": [
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
