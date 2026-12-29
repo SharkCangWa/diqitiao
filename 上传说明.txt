@@ -1,3 +1,0 @@
-// 网页游戏_GitHub发布（GitHub Pages 根目录内容）
-// 上传时把本目录里的全部文件放到仓库根目录（index.html、assets/、img/、manifest.webmanifest、.nojekyll 等）。
-// 线上地址：https://sharkcangwa.github.io/diqitiao/
